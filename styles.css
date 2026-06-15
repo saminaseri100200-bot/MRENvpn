@@ -1,0 +1,176 @@
+:root {
+  color-scheme: dark;
+  --bg: #07111f;
+  --card: rgba(14, 28, 48, 0.82);
+  --muted: #9fb1c7;
+  --text: #eef6ff;
+  --primary: #31d7a9;
+  --primary-dark: #159f7a;
+  --danger: #ff5c7a;
+  --border: rgba(255, 255, 255, 0.12);
+  font-family: Vazirmatn, IRANSans, Tahoma, system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top left, rgba(49, 215, 169, 0.26), transparent 34rem),
+    linear-gradient(135deg, #07111f 0%, #0b1d33 52%, #0d1226 100%);
+}
+
+.app-shell {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 4rem 0;
+}
+
+.hero-card,
+.metric-card {
+  border: 1px solid var(--border);
+  background: var(--card);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(18px);
+}
+
+.hero-card {
+  display: grid;
+  gap: 1.5rem;
+  max-width: 720px;
+  margin: 0 auto 1.5rem;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  border-radius: 32px;
+  text-align: center;
+}
+
+.brand-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.logo {
+  display: grid;
+  width: 64px;
+  height: 64px;
+  place-items: center;
+  border-radius: 22px;
+  background: linear-gradient(135deg, var(--primary), #6ae8ff);
+  color: #042016;
+  font-size: 2rem;
+  font-weight: 900;
+}
+
+.eyebrow {
+  margin: 0 0 0.35rem;
+  color: var(--primary);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 4rem);
+  line-height: 1.15;
+}
+
+.intro {
+  max-width: 34rem;
+  margin: 0 auto;
+  color: var(--muted);
+  font-size: 1.1rem;
+  line-height: 1.9;
+}
+
+.status-panel {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  min-height: 54px;
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--muted);
+}
+
+.status-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+  background: var(--danger);
+  box-shadow: 0 0 22px var(--danger);
+}
+
+.status-dot.connected {
+  background: var(--primary);
+  box-shadow: 0 0 22px var(--primary);
+}
+
+.connect-button {
+  width: min(100%, 320px);
+  margin: 0 auto;
+  border: 0;
+  border-radius: 999px;
+  padding: 1rem 2rem;
+  background: linear-gradient(135deg, var(--primary), #6ae8ff);
+  color: #042016;
+  cursor: pointer;
+  font: inherit;
+  font-size: 1.25rem;
+  font-weight: 900;
+  transition: transform 180ms ease, filter 180ms ease;
+}
+
+.connect-button:hover {
+  filter: brightness(1.08);
+  transform: translateY(-2px);
+}
+
+.connect-button.connected {
+  background: linear-gradient(135deg, var(--danger), #ffb86a);
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.metric-card {
+  display: grid;
+  gap: 0.55rem;
+  min-height: 160px;
+  padding: 1.25rem;
+  border-radius: 24px;
+}
+
+.metric-label,
+.metric-card small {
+  color: var(--muted);
+}
+
+.metric-card strong {
+  font-size: 1.45rem;
+}
+
+@media (max-width: 760px) {
+  .app-shell {
+    padding: 2rem 0;
+  }
+
+  .brand-row {
+    flex-direction: column;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}

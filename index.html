@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="MRENvpn یک رابط کاربری سبک برای مدیریت اتصال امن VPN است." />
+    <title>MRENvpn | اتصال امن و سریع</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero-card" aria-labelledby="app-title">
+        <div class="brand-row">
+          <div class="logo" aria-hidden="true">M</div>
+          <div>
+            <p class="eyebrow">MRENvpn</p>
+            <h1 id="app-title">اتصال امن، سریع و ساده</h1>
+          </div>
+        </div>
+
+        <p class="intro">
+          با یک لمس به بهترین سرور متصل شوید، وضعیت امنیتی خود را ببینید و مصرف داده را دنبال کنید.
+        </p>
+
+        <div class="status-panel" aria-live="polite">
+          <span id="status-dot" class="status-dot disconnected"></span>
+          <span id="status-label">قطع اتصال</span>
+        </div>
+
+        <button id="connect-button" class="connect-button" type="button">
+          اتصال
+        </button>
+      </section>
+
+      <section class="dashboard-grid" aria-label="اطلاعات اتصال VPN">
+        <article class="metric-card">
+          <span class="metric-label">سرور پیشنهادی</span>
+          <strong id="server-name">تهران - سریع‌ترین</strong>
+          <small>انتخاب خودکار بر اساس پینگ</small>
+        </article>
+
+        <article class="metric-card">
+          <span class="metric-label">IP محافظت‌شده</span>
+          <strong id="ip-address">--.--.--.--</strong>
+          <small>پس از اتصال نمایش داده می‌شود</small>
+        </article>
+
+        <article class="metric-card">
+          <span class="metric-label">مصرف امروز</span>
+          <strong id="usage">۰ مگابایت</strong>
+          <small>به‌روزرسانی لحظه‌ای</small>
+        </article>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
